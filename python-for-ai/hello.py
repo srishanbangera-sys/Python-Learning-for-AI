@@ -1,8 +1,7 @@
-def check_weather():
-    temp = 25
-    if temp > 30:
-        print("its hot")
-    else:
-        print("Its not hot")
+def greet_alice():
+    print("Hello, Alice!")
 
-check_weather()
+def greet(name, last_name):
+    print(f"Hello, {name} {last_name}")
+
+greet("dave", "ELe")
